@@ -6,6 +6,14 @@
 ### Vad hade jag för problem?
 * 
 
+# 2019-03-21
+### Vad har jag gjort?
+* Jag har skapat min sidebar som jag kan få fram genom att trycka på meny knappen. Den fungera genom ett script med en eventListener på min meny icon som kallar på en funktion som togglar active på min sidebar med en sidabar klass. Sidebaren som är position absolute flyttas då från left:-50%; till left: 0; med en transition som skapar en fin animation. Jag har även börjat på en animation som långsamt ska flytta ett antal bilder åt vänster på min index sida.
+### Vad ska jag göra?
+* skapa mina andra sidor och fixa så att animationen jag började på fungerar som den ska. 
+### Vad hade jag för problem?
+* Jag hade problem med att få min sidebar till rätt längd, jag försökte få den att täcka skärmen från sin position under headern till botten av skärmen. Detta gick inte så bra och jag insg att det inte var så snyggt så jag ändrade min design. Min nya animation fuckar typ upp hela sidan också så det måsta jag fixa.
+
 # 2019-03-14
 ### Vad har jag gjort?
 * Jag har lagt till min item of the day ruta med en bild och lite text. Jag har även ritat lite i paint för att göra lite olika bilder till sidan.
