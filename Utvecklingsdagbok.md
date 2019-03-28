@@ -1,10 +1,10 @@
-# 2019-0
-### Vad har jag gjort?
-* 
-### Vad ska jag göra?
-* 
-### Vad hade jag för problem?
-* 
+
+### Vad blev jag stoltast över?
+* Ingenting asså det här projektet gick skit.
+### Vad var svårast?
+* allt.
+### Vilka förbättringar kan jag göra?
+* Jag måste jobba effektivare, med bättra skissar och planering så att jag har klara mål med mitt arbete. Jag måste göra allt bättre. Jag tror främst att det är planeringsarbetet som borde förbättras för att jag ska göra bättre projekt i framtiden.
 
 # 2019-03-21
 ### Vad har jag gjort?
